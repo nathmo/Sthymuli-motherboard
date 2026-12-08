@@ -140,12 +140,12 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.15,
+        "min_connection": 0.15,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_to_hole": 0.5,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
@@ -153,7 +153,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -206,7 +203,18 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.2,
+        0.25,
+        0.3,
+        0.5,
+        0.6,
+        1.0,
+        1.2,
+        2.0,
+        2.5,
+        3.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +241,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -589,14 +606,367 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.25,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Audio",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Charger",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power1A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.6,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power5A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power6A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 3.0,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Speaker",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_via_gap": 0.2,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.25,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Fine",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 2
       }
     ],
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
-    "netclass_patterns": []
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power6A",
+        "pattern": "+BATT"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "/BMS/VBAT"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "B-"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "BAT+EAST"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "BAT+NORTH"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "BAT+SOUTH"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "BAT+WEST"
+      },
+      {
+        "netclass": "Power6A",
+        "pattern": "Net-(M401-D)"
+      },
+      {
+        "netclass": "Power5A",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power5A",
+        "pattern": "/5VBoost/5V"
+      },
+      {
+        "netclass": "Power5A",
+        "pattern": "Net-(U502-IN)"
+      },
+      {
+        "netclass": "Power5A",
+        "pattern": "/5VBoost/BST_SW"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "/ChargerPD/VBUS"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "/ChargerPD/VBUS_F"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "/ChargerPD/CHG_VCC"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "/ChargerPD/CHG_SW"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "/ChargerPD/CHG_CSP"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "/ChargerPD/VBAT"
+      },
+      {
+        "netclass": "Charger",
+        "pattern": "Net-(JP101-A)"
+      },
+      {
+        "netclass": "Power1A",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power1A",
+        "pattern": "/3V3BuckBoost/3V3"
+      },
+      {
+        "netclass": "Power1A",
+        "pattern": "Net-(U201-L1)"
+      },
+      {
+        "netclass": "Power1A",
+        "pattern": "Net-(U201-L2)"
+      },
+      {
+        "netclass": "Power1A",
+        "pattern": "/3V3_ANA"
+      },
+      {
+        "netclass": "Power1A",
+        "pattern": "Net-(D105-K)"
+      },
+      {
+        "netclass": "Speaker",
+        "pattern": "Net-(U106-VON)"
+      },
+      {
+        "netclass": "Speaker",
+        "pattern": "Net-(U106-VOP)"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "MK_*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "Net-(U105-MIC*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "/MICBIAS*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "Net-(U105-REF*"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "ESP_D+"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "ESP_D-"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "I2S_DSIN"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "I2S_LCLK"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "I2S_MCLK"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "I2S_SCLK"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SCL"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SDA"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "Net-(U105-SDOUT2*"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SDA_EAST"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SCL_EAST"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SDA_SOUTH"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SCL_SOUTH"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SDA_WEST"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SCL_WEST"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SDA_NORTH"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SCL_NORTH"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SDA_EXT"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "SCL_EXT"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

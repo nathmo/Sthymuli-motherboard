@@ -9941,6 +9941,10 @@
 		(uuid "f98b61c4-399d-4649-be95-21b758861aa8")
 	)
 	(no_connect
+		(at 134.62 261.62)
+		(uuid "d78792a6-b6e5-469a-9851-c66d6af4b0c7")
+	)
+	(no_connect
 		(at 312.42 96.52)
 		(uuid "01a8527e-d951-4e5b-b9d8-66d74edbd097")
 	)
@@ -10439,16 +10443,6 @@
 			(type default)
 		)
 		(uuid "10b93479-7195-42c8-a37d-7e25971f6b7c")
-	)
-	(wire
-		(pts
-			(xy 134.62 261.62) (xy 139.7 261.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10f8ab03-19ef-4e0d-a4a9-0261f3ad57e5")
 	)
 	(wire
 		(pts
@@ -31548,82 +31542,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "JP103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:TestPoint")
-		(at 139.7 261.62 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "726e3a31-9b6c-49db-a604-77b18b746cb4")
-		(property "Reference" "TP101"
-			(at 146.05 261.62 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TXD0"
-			(at 151.13 261.62 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:TestPoint_Pad_D1.0mm"
-			(at 139.7 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 139.7 261.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9dd68cce-0464-468b-89d7-4e045a6da79c")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "TP101")
 					(unit 1)
 				)
 			)
