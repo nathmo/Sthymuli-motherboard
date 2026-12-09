@@ -1,0 +1,517 @@
+{
+ "file": "cb_v1.kicad_pcb",
+ "copper_layers": 2,
+ "thickness_mm": 1.6,
+ "board_area_mm2": 4243.2,
+ "outlines": 1,
+ "outline_areas": [
+  4243.2
+ ],
+ "bbox": [
+  73.541771,
+  71.217725,
+  227.14048600000004,
+  107.078659
+ ],
+ "footprints": [
+  {
+   "ref": "R6",
+   "value": "100K",
+   "lib": "Resistor_SMD:R_0603_1608Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "SW2",
+   "value": "SW_Push",
+   "lib": "sthymuli:XKB5858",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 56.768,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "D6",
+   "value": "WS2812B",
+   "lib": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "Q3",
+   "value": "Q_PMOS_GSD",
+   "lib": "Package_TO_SOT_SMD:TSOT-23",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 14.756,
+   "pads": 3,
+   "th_pads": 0
+  },
+  {
+   "ref": "C6",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "SW1",
+   "value": "SW_Push",
+   "lib": "sthymuli:XKB5858",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 56.768,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "U2",
+   "value": "ITR9909",
+   "lib": "sthymuli:ITR_9909_Vertical",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "board_only"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": true,
+   "courtyard_mm2": 40.439,
+   "pads": 4,
+   "th_pads": 4
+  },
+  {
+   "ref": "D7",
+   "value": "WS2812B",
+   "lib": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "C2",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U1",
+   "value": "ITR9909",
+   "lib": "sthymuli:ITR_9909_Horizontal",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "board_only"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": true,
+   "courtyard_mm2": 38.72,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "R4",
+   "value": "27R",
+   "lib": "Resistor_SMD:R_0603_1608Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C4",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "REF**",
+   "value": "OSHW-Logo_19x20mm_SilkScreen",
+   "lib": "Symbol:OSHW-Logo_19x20mm_SilkScreen",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "exclude_from_pos_files",
+    "exclude_from_bom"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 0.0,
+   "pads": 0,
+   "th_pads": 0
+  },
+  {
+   "ref": "R5",
+   "value": "100K",
+   "lib": "Resistor_SMD:R_0603_1608Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D3",
+   "value": "WS2812B",
+   "lib": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "C1",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C3",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "G***",
+   "value": "LOGO",
+   "lib": "LOGO",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "board_only",
+    "exclude_from_pos_files",
+    "exclude_from_bom"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": true,
+   "courtyard_mm2": 0.0,
+   "pads": 0,
+   "th_pads": 0
+  },
+  {
+   "ref": "R2",
+   "value": "3K3",
+   "lib": "Resistor_SMD:R_0603_1608Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D4",
+   "value": "WS2812B",
+   "lib": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "Q1",
+   "value": "NX7002AK",
+   "lib": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 9.54,
+   "pads": 3,
+   "th_pads": 0
+  },
+  {
+   "ref": "R1",
+   "value": "3K3",
+   "lib": "Resistor_SMD:R_0603_1608Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R3",
+   "value": "27R",
+   "lib": "Resistor_SMD:R_0603_1608Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D5",
+   "value": "WS2812B",
+   "lib": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "C5",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D1",
+   "value": "WS2812B",
+   "lib": "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "Q2",
+   "value": "NX7002AK",
+   "lib": "Package_TO_SOT_SMD:SOT-23",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 9.54,
+   "pads": 3,
+   "th_pads": 0
+  },
+  {
+   "ref": "C7",
+   "value": "100nF",
+   "lib": "Capacitor_SMD:C_0402_1005Metric",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1.674,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U3",
+   "value": "LSM6DS3",
+   "lib": "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 10.5,
+   "pads": 14,
+   "th_pads": 0
+  },
+  {
+   "ref": "BT1",
+   "value": "Battery_Cell",
+   "lib": "sthymuli:Battery_Holder_18650_robop",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "through_hole"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1718.53,
+   "pads": 3,
+   "th_pads": 1
+  },
+  {
+   "ref": "J1",
+   "value": "Conn_02x08_Counter_Clockwise",
+   "lib": "Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical_SMD",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 192.765,
+   "pads": 16,
+   "th_pads": 0
+  }
+ ]
+}

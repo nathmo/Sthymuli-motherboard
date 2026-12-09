@@ -1,0 +1,2986 @@
+{
+ "file": "mb_v2.kicad_pcb",
+ "copper_layers": 4,
+ "thickness_mm": 1.6,
+ "board_area_mm2": 2338.7,
+ "outlines": 1,
+ "outline_areas": [
+  2566.1
+ ],
+ "bbox": [
+  22.44459042290081,
+  58.14309041006376,
+  102.55463860457458,
+  135.85797773061498
+ ],
+ "footprints": [
+  {
+   "ref": "U101",
+   "value": "CH224K",
+   "lib": "sthymuli_jlc:ESSOP-10_L4.9-W3.9-P1.0-LS6.0-TL-EP",
+   "mpn": "CH224K",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 19.11,
+   "pads": 11,
+   "th_pads": 0
+  },
+  {
+   "ref": "R128",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "F402",
+   "value": "PTC 2A hold 4A trip 1812",
+   "lib": "sthymuli_jlc:F1812",
+   "mpn": "BSMD2920-400-24V",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 14.774,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R504",
+   "value": "6.8k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23212",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D107",
+   "value": "WS2812B-V6",
+   "lib": "sthymuli_jlc:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "C52917433",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "U502",
+   "value": "SY6280AAC",
+   "lib": "sthymuli_jlc:SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BL",
+   "mpn": "SY6280AAC",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.524,
+   "pads": 5,
+   "th_pads": 0
+  },
+  {
+   "ref": "C501",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "Q101",
+   "value": "NX7002AKVL",
+   "lib": "sthymuli_jlc:SOT-23",
+   "mpn": "C551606",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 9.54,
+   "pads": 3,
+   "th_pads": 0
+  },
+  {
+   "ref": "R122",
+   "value": "100R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22775",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C201",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C505",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C130",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R102",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U103",
+   "value": "TCA9548APWR",
+   "lib": "sthymuli_jlc:TSSOP-24_L7.8-W4.4-P0.65-LS6.4-BL",
+   "mpn": "TCA9548APWR",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 34.32,
+   "pads": 24,
+   "th_pads": 0
+  },
+  {
+   "ref": "R308",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D108",
+   "value": "SMF5.0A",
+   "lib": "sthymuli_jlc:SOD-123F_L2.8-W1.8-LS3.7-RD",
+   "mpn": "C151296",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.59,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R201",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C503",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R104",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C102",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R113",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R505",
+   "value": "120k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25808",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R137",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R108",
+   "value": "2.2k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C4190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R506",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D101",
+   "value": "LESD5D5.0CT1G",
+   "lib": "sthymuli_jlc:D_SOD-523",
+   "mpn": "C5246195",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 3.5,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U105",
+   "value": "ES7210",
+   "lib": "sthymuli_jlc:QFN-32_L4.0-W4.0-P0.40-BL-EP2.7",
+   "mpn": "ES7210",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 16.0,
+   "pads": 33,
+   "th_pads": 0
+  },
+  {
+   "ref": "R110",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R103",
+   "value": "6.8k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23212",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C507",
+   "value": "47nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C1622",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C506",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R203",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D104",
+   "value": "BAT54WS",
+   "lib": "sthymuli_jlc:D_SOD-323",
+   "mpn": "C7502694",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.08,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C103",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "F401",
+   "value": "PTC 2A hold 4A trip 1812",
+   "lib": "sthymuli_jlc:F1812",
+   "mpn": "BSMD2920-400-24V",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 14.774,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R114",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R130",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R112",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C203",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R501",
+   "value": "178k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22823",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C512",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R124",
+   "value": "470R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23179",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R132",
+   "value": "100R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22775",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R136",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R105",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C111",
+   "value": "4.7uF 16V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C19666",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C504",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D106",
+   "value": "WS2812B-V6",
+   "lib": "sthymuli_jlc:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm",
+   "mpn": "C52917433",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 37.95,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "C122",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C307",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U107",
+   "value": "SRV05-4",
+   "lib": "sthymuli_jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "mpn": "C558418",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.73,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "C511",
+   "value": "4.7uF 16V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C19666",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "JP108",
+   "value": "SolderJumper_2_Bridged",
+   "lib": "sthymuli_jlc:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "exclude_from_bom",
+    "allow_soldermask_bridges"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 8.25,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R127",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R131",
+   "value": "100R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22775",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C402",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R205",
+   "value": "91k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23265",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U201",
+   "value": "TPS63802DLAR",
+   "lib": "sthymuli_jlc:VSON-10_L3.0-W2.0-P0.50-TL",
+   "mpn": "C2845237",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.0,
+   "pads": 10,
+   "th_pads": 0
+  },
+  {
+   "ref": "R503",
+   "value": "316k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25814",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C303",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U102",
+   "value": "ESP32-S3-WROOM-1-N16",
+   "lib": "sthymuli_jlc:ESP32-S3-WROOM-1",
+   "mpn": "C2913199",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 1401.9,
+   "pads": 62,
+   "th_pads": 12
+  },
+  {
+   "ref": "C509",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C121",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U108",
+   "value": "SRV05-4",
+   "lib": "sthymuli_jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "mpn": "C558418",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.73,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "C510",
+   "value": "6.8nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C1631",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C135",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C202",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R133",
+   "value": "100R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22775",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "SW102",
+   "value": "XKB5858-W-F",
+   "lib": "sthymuli_jlc:XKB5858",
+   "mpn": "C2884737",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 51.5,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "U104",
+   "value": "IRM-H638T/TR2",
+   "lib": "sthymuli_jlc:Everlight_IRM-H6xxT",
+   "mpn": "C91447",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 45.65,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "R204",
+   "value": "511k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23194",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R403",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R123",
+   "value": "470R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23179",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C105",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C132",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C106",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D103",
+   "value": "BAT54WS",
+   "lib": "sthymuli_jlc:D_SOD-323",
+   "mpn": "C7502694",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.08,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "JP103",
+   "value": "SolderJumper_2_Bridged",
+   "lib": "sthymuli_jlc:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "exclude_from_bom",
+    "allow_soldermask_bridges"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 8.25,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C107",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C125",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R135",
+   "value": "33R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23140",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R118",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C101",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "L201",
+   "value": "0.47uH Isat 6A 21mR (PSPMAA0412-R47M-ANP)",
+   "lib": "sthymuli_jlc:IND-SMD_L4.4-W4.2_PSPMAA0412",
+   "mpn": "C705330",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 18.04,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R202",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R109",
+   "value": "2.2k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C4190",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "F404",
+   "value": "PTC 2A hold 4A trip 1812",
+   "lib": "sthymuli_jlc:F1812",
+   "mpn": "BSMD2920-400-24V",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 14.774,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C508",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C136",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "FB101",
+   "value": "600R@100MHz",
+   "lib": "sthymuli_jlc:L_0805_2012Metric",
+   "mpn": "C1017",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 5.95,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C131",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R134",
+   "value": "33R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23140",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C115",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R120",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R117",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R502",
+   "value": "56k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23206",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R404",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R119",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U501",
+   "value": "TPS61088RHLR",
+   "lib": "sthymuli_jlc:VQFN-20_L4.6-W3.6-P0.50-BL",
+   "mpn": "C87357",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 15.75,
+   "pads": 21,
+   "th_pads": 0
+  },
+  {
+   "ref": "R507",
+   "value": "3.3k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22978",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U302",
+   "value": "LM74700QDBVRQ1",
+   "lib": "sthymuli_jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+   "mpn": "C2941042",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.73,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "R116",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R402",
+   "value": "2k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22975",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C114",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "JP107",
+   "value": "SolderJumper_2_Bridged",
+   "lib": "sthymuli_jlc:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm",
+   "mpn": "",
+   "side": "F.Cu",
+   "attrs": [
+    "exclude_from_bom",
+    "allow_soldermask_bridges"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 8.25,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R115",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C118",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D102",
+   "value": "LESD5D5.0CT1G",
+   "lib": "sthymuli_jlc:D_SOD-523",
+   "mpn": "C5246195",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 3.5,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "Q303",
+   "value": "DMN3404LQ-7",
+   "lib": "sthymuli_jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4",
+   "mpn": "C461021",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 3.77,
+   "pads": 3,
+   "th_pads": 0
+  },
+  {
+   "ref": "C502",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C108",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "F.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "U401",
+   "value": "HY2112-AB",
+   "lib": "sthymuli_jlc:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+   "mpn": "C168763",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.64,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "R304",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R107",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_1206_3216Metric",
+   "mpn": "C4410",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 10.306,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R126",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R140",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "FPC102",
+   "value": "1.0K-GT-15PB",
+   "lib": "sthymuli_jlc:FPC-SMD_15P-P1.00_HDGC_1.0K-GT-15PB",
+   "mpn": "1.0K-GT-15PB",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 55.25,
+   "pads": 30,
+   "th_pads": 0
+  },
+  {
+   "ref": "D302",
+   "value": "SS54",
+   "lib": "sthymuli_jlc:SMA_L4.4-W2.8-LS5.4-R-RD",
+   "mpn": "C22452",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 13.158,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "TP101",
+   "value": "TXD0",
+   "lib": "sthymuli_jlc:TestPoint_Pad_D1.0mm",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "exclude_from_bom"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 3.137,
+   "pads": 1,
+   "th_pads": 0
+  },
+  {
+   "ref": "R125",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C305",
+   "value": "220nF 25V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C21120",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "TP102",
+   "value": "RXD0",
+   "lib": "sthymuli_jlc:TestPoint_Pad_D1.0mm",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "exclude_from_bom"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 3.137,
+   "pads": 1,
+   "th_pads": 0
+  },
+  {
+   "ref": "FPC103",
+   "value": "1.0K-GT-15PB",
+   "lib": "sthymuli_jlc:FPC-SMD_15P-P1.00_HDGC_1.0K-GT-15PB",
+   "mpn": "1.0K-GT-15PB",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 55.25,
+   "pads": 30,
+   "th_pads": 0
+  },
+  {
+   "ref": "C113",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D105",
+   "value": "M7",
+   "lib": "sthymuli_jlc:D_SMA",
+   "mpn": "C95872",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 24.5,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R106",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C120",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R306",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R302",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C119",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "L301",
+   "value": "10uH Isat 5.5A (FXL0630-100-M)",
+   "lib": "sthymuli_jlc:IND-SMD_L7.3-W6.8",
+   "mpn": "null",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 49.64,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C129",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C117",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C134",
+   "value": "10uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C15850",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R111",
+   "value": "4.7k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C23162",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "L501",
+   "value": "2.2uH Isat 18A 7mR (FXL1040-2R2-M)",
+   "lib": "sthymuli_jlc:IND-SMD_L11.5-W10.5",
+   "mpn": "C167228",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 115.0,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "JP101",
+   "value": "SolderJumper_2_Bridged",
+   "lib": "sthymuli_jlc:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "exclude_from_bom",
+    "allow_soldermask_bridges"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 8.25,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C112",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C116",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "SW101",
+   "value": "XKB5858-W-F",
+   "lib": "sthymuli_jlc:XKB5858",
+   "mpn": "C2884737",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 51.5,
+   "pads": 6,
+   "th_pads": 0
+  },
+  {
+   "ref": "F403",
+   "value": "PTC 2A hold 4A trip 1812",
+   "lib": "sthymuli_jlc:F1812",
+   "mpn": "BSMD2920-400-24V",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 14.774,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R139",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R307",
+   "value": "47mR 1% 0.5W",
+   "lib": "sthymuli_jlc:RES-SMD_L3.2-W1.6",
+   "mpn": "C859912",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 5.12,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C306",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_0805_2012Metric",
+   "mpn": "C45783",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 6.664,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C133",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "G***",
+   "value": "LOGO",
+   "lib": "LOGO",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "board_only",
+    "exclude_from_pos_files",
+    "exclude_from_bom"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": true,
+   "courtyard_mm2": 447.008,
+   "pads": 0,
+   "th_pads": 0
+  },
+  {
+   "ref": "FPC101",
+   "value": "1.0K-GT-15PB",
+   "lib": "sthymuli_jlc:FPC-SMD_15P-P1.00_HDGC_1.0K-GT-15PB",
+   "mpn": "1.0K-GT-15PB",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 55.25,
+   "pads": 30,
+   "th_pads": 0
+  },
+  {
+   "ref": "TH301",
+   "value": "NTC 10k B3950",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C2889049",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C126",
+   "value": "47uF 10V",
+   "lib": "sthymuli_jlc:C_1206_3216Metric",
+   "mpn": "C96123",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 10.58,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C124",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C304",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R309",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "FPC104",
+   "value": "1.0K-GT-15PB",
+   "lib": "sthymuli_jlc:FPC-SMD_15P-P1.00_HDGC_1.0K-GT-15PB",
+   "mpn": "1.0K-GT-15PB",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 55.25,
+   "pads": 30,
+   "th_pads": 0
+  },
+  {
+   "ref": "R101",
+   "value": "10k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25804",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "JP102",
+   "value": "SolderJumper_2_Bridged",
+   "lib": "sthymuli_jlc:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "exclude_from_bom",
+    "allow_soldermask_bridges"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 8.25,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C302",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_1206_3216Metric",
+   "mpn": "CL31A226KAHNNNE",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 10.58,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "Q302",
+   "value": "AO4435",
+   "lib": "sthymuli_jlc:SOIC-8_L4.9-W3.8-P1.27-LS6.0-BL",
+   "mpn": "C5224296",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 19.11,
+   "pads": 8,
+   "th_pads": 0
+  },
+  {
+   "ref": "U301",
+   "value": "CN3801",
+   "lib": "sthymuli_jlc:SSOP-10_L4.9-W3.9-P1.00-LS6.0-BL",
+   "mpn": "C840499",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 19.11,
+   "pads": 10,
+   "th_pads": 0
+  },
+  {
+   "ref": "C309",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C104",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "J101",
+   "value": "HC-TYPE-C-16P-FL6.65Q-5A-06",
+   "lib": "sthymuli_jlc:CONN-TH_HC-TYPE-C-16P-FL6.65Q-5A-06",
+   "mpn": "C5342434",
+   "side": "B.Cu",
+   "attrs": [
+    "through_hole"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 67.936,
+   "pads": 22,
+   "th_pads": 22
+  },
+  {
+   "ref": "Q301",
+   "value": "AO3400A",
+   "lib": "sthymuli_jlc:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+   "mpn": "C20917",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 3.77,
+   "pads": 3,
+   "th_pads": 0
+  },
+  {
+   "ref": "U106",
+   "value": "NS4168_C910588",
+   "lib": "sthymuli_jlc:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP",
+   "mpn": "NS4168",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 19.11,
+   "pads": 9,
+   "th_pads": 0
+  },
+  {
+   "ref": "F301",
+   "value": "PTC 3A hold 24V",
+   "lib": "sthymuli_jlc:F1812",
+   "mpn": "C2892380",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 14.774,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C301",
+   "value": "22uF 25V",
+   "lib": "sthymuli_jlc:C_1206_3216Metric",
+   "mpn": "CL31A226KAHNNNE",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 10.58,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R305",
+   "value": "120R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22787",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R138",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C401",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "LS101",
+   "value": "KLJ-01304T-08R07W",
+   "lib": "sthymuli_jlc:Speaker KELIKING KLJ-01304T-08R07W",
+   "mpn": "C18186315",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 169.0,
+   "pads": 4,
+   "th_pads": 0
+  },
+  {
+   "ref": "REF**",
+   "value": "OSHW-Logo_19x20mm_SilkScreen",
+   "lib": "Symbol:OSHW-Logo_19x20mm_SilkScreen",
+   "mpn": "",
+   "side": "B.Cu",
+   "attrs": [
+    "exclude_from_pos_files",
+    "exclude_from_bom"
+   ],
+   "dnp": false,
+   "excl_bom": true,
+   "board_only": false,
+   "courtyard_mm2": 0.0,
+   "pads": 0,
+   "th_pads": 0
+  },
+  {
+   "ref": "C127",
+   "value": "47uF 10V",
+   "lib": "sthymuli_jlc:C_1206_3216Metric",
+   "mpn": "C96123",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 10.58,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C308",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R121",
+   "value": "100k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C25803",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R303",
+   "value": "274k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22968",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "D303",
+   "value": "SMAJ12A",
+   "lib": "sthymuli_jlc:SMA_L4.3-W2.6-LS5.2-RD",
+   "mpn": "C148213",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 11.232,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R301",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C109",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C128",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "M402",
+   "value": "WSD20100DN56",
+   "lib": "sthymuli_jlc:TDSON-8-1",
+   "mpn": "C5185318",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 40.526,
+   "pads": 14,
+   "th_pads": 0
+  },
+  {
+   "ref": "C123",
+   "value": "100nF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C14663",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "C110",
+   "value": "1uF 50V",
+   "lib": "sthymuli_jlc:C_0603_1608Metric",
+   "mpn": "C15849",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R401",
+   "value": "100R",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C22775",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "R129",
+   "value": "1k",
+   "lib": "sthymuli_jlc:R_0603_1608Metric",
+   "mpn": "C21190",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 4.322,
+   "pads": 2,
+   "th_pads": 0
+  },
+  {
+   "ref": "RJ101",
+   "value": "HC-RJ45-5JA-1-1",
+   "lib": "sthymuli_jlc:RJ45-TH_HC-RJ45-5JA-1-1",
+   "mpn": "HC-RJ45-5JA-1-1",
+   "side": "B.Cu",
+   "attrs": [
+    "through_hole"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 221.56,
+   "pads": 16,
+   "th_pads": 16
+  },
+  {
+   "ref": "M401",
+   "value": "WSD20100DN56",
+   "lib": "sthymuli_jlc:TDSON-8-1",
+   "mpn": "C5185318",
+   "side": "B.Cu",
+   "attrs": [
+    "smd"
+   ],
+   "dnp": false,
+   "excl_bom": false,
+   "board_only": false,
+   "courtyard_mm2": 40.526,
+   "pads": 14,
+   "th_pads": 0
+  }
+ ]
+}
